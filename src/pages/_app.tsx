@@ -10,8 +10,8 @@ import '@/pages/about/about.css'
 import '@/components/footer/footer.css'
 
 import type { AppProps } from "next/app";
-import { SearchProvider } from "./context/searchcontext";
-import { CartProvider } from "./cartcontext/cartcontext";
+import { SearchProvider } from "../context/searchcontext";
+import { CartProvider } from "../context/cartcontext";
 import Navigation from "@/components/nav/Navigation";
 import Footer from "@/components/footer/Footer";
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCart } from "@/pages/cartcontext/cartcontext";
+import { useCart } from "@/context/cartcontext";
 import { useRouter } from "next/navigation";
 
 function AddToCartButton({ product }: any) {

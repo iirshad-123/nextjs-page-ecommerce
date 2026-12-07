@@ -1,6 +1,6 @@
 import { useRouter } from "next/router";
 import { useEffect, useState } from "react";
-import { ProductService } from "../services/product-services";
+import { ProductService } from "../../services/product-services";
 import AddToCartButton from "@/components/addtocart/AddToCartButton";
 
 

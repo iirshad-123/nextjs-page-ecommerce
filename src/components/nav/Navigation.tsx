@@ -1,9 +1,9 @@
 "use client";
 import Link from "next/link";
 // import "./navigation.css";
-import { useCart } from "@/pages/cartcontext/cartcontext";
+import { useCart } from "@/context/cartcontext";
 import { Search, ShoppingCart } from "lucide-react";
-import { useSearch } from "@/pages/context/searchcontext";
+import { useSearch } from "@/context/searchcontext";
 
 function Navigation() {
   const { cart } = useCart();

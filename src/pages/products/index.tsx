@@ -35,8 +35,8 @@
 
 import React, { Suspense } from "react";
 // import "./product.css";
-import ProductsList from "./productlist";
-import { ProductService } from "../services/product-services";
+import ProductsList from "../../components/products/productlist";
+import { ProductService } from "../../services/product-services";
 
 export async function getServerSideProps() {
   const products = await ProductService.getProduct();

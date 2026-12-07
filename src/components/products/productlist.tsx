@@ -1,7 +1,6 @@
 "use client";
-
-import ProductCard from "../components/product-card/ProductCard";
-import { useSearch } from "../search/search";
+import ProductCard from "@/components/ProductCard";
+import { useSearch } from "../../context/searchcontext";
 
 export default function ProductsList({ products }: any) {
   const { searchTerm } = useSearch();

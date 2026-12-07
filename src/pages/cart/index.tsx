@@ -2,10 +2,8 @@
  
 
 // import './cart.css'
-
-import { useCart } from '../cartcontext/cartcontext';
-
-import { useSearch } from "../context/searchcontext";
+import { useCart } from '../../context/cartcontext';
+import { useSearch } from '../../context/searchcontext';
 
 
 export default function Cart() {
