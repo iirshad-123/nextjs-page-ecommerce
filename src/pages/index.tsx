@@ -1,82 +1,232 @@
+
 import Image from "next/image";
-import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
+import {
+  ArrowRight,
+  Truck,
+  ShieldCheck,
+  Headset,
+  Sparkles,
+  ShoppingBag,
+  Heart,
+  Star,
+} from "lucide-react";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export default function Home() {
   return (
-    <div
-      className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black`}
-    >
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main className="home">
+
+      {/* HERO SECTION */}
+      <section className="hero">
+
         <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+          src="/images/shop-bg.jpg"
+          alt="Premium fashion collection"
+          fill
           priority
+          className="hero-image"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              index.tsx
-            </code>{" "}
-            file.
+
+        <div className="hero-overlay"></div>
+
+        <div className="hero-content">
+          <div className="hero-tag">
+            <Sparkles size={15} />
+            NEW COLLECTION 2026
+          </div>
+
+          <h1>
+            Discover Your
+            <br />
+            <span>Perfect Style.</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+
+          <p className="hero-description">
+            Explore premium products, discover new trends,
+            and find everything you love in one place.
+            Your next favourite is just a click away.
           </p>
+
+          <div className="hero-actions">
+            <Link href="/products" className="shop-button">
+              Explore Collection <ArrowRight size={19} />
+            </Link>
+
+            <Link href="/aboutus" className="learn-button">
+              Discover Our Story
+            </Link>
+          </div>
+
+          <div className="hero-footer">
+            <span>QUALITY PRODUCTS</span>
+            <span>·</span>
+            <span>SECURE SHOPPING</span>
+            <span>·</span>
+            <span>FAST DELIVERY</span>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs/pages/getting-started?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="hero-side-text">
+          STYLE · QUALITY · COMFORT
         </div>
-      </main>
-    </div>
+
+      </section>
+
+
+      {/* BENEFITS SECTION */}
+      <section className="benefits-section">
+
+        <div className="benefit">
+          <div className="benefit-icon">
+            <Truck size={25} />
+          </div>
+          <div>
+            <h3>Fast Delivery</h3>
+            <p>Quick and reliable delivery</p>
+          </div>
+        </div>
+
+        <div className="benefit">
+          <div className="benefit-icon">
+            <ShieldCheck size={25} />
+          </div>
+          <div>
+            <h3>Secure Shopping</h3>
+            <p>Safe and secure payments</p>
+          </div>
+        </div>
+
+        <div className="benefit">
+          <div className="benefit-icon">
+            <Headset size={25} />
+          </div>
+          <div>
+            <h3>Customer Support</h3>
+            <p>We're here to help you</p>
+          </div>
+        </div>
+
+        <div className="benefit">
+          <div className="benefit-icon">
+            <Heart size={25} />
+          </div>
+          <div>
+            <h3>Quality Products</h3>
+            <p>Products you'll love</p>
+          </div>
+        </div>
+
+      </section>
+
+
+      {/* CATEGORY SECTION */}
+      <section className="category-section">
+
+        <div className="section-heading">
+          <div>
+            <span>EXPLORE OUR COLLECTION</span>
+            <h2>Shop by Category</h2>
+            <p>Find exactly what you're looking for.</p>
+          </div>
+
+          <Link href="/products" className="view-all">
+            View All Products <ArrowRight size={17} />
+          </Link>
+        </div>
+
+        <div className="category-grid">
+
+          <Link href="/products" className="category-card category-one">
+            <div className="category-card-content">
+              <span>01 / COLLECTION</span>
+              <h3>Fashion & Style</h3>
+              <p>Discover your everyday style</p>
+              <div className="category-arrow">
+                <ArrowRight size={20} />
+              </div>
+            </div>
+          </Link>
+
+          <Link href="/products" className="category-card category-two">
+            <div className="category-card-content">
+              <span>02 / COLLECTION</span>
+              <h3>Electronics</h3>
+              <p>Technology made simple</p>
+              <div className="category-arrow">
+                <ArrowRight size={20} />
+              </div>
+            </div>
+          </Link>
+
+          <Link href="/products" className="category-card category-three">
+            <div className="category-card-content">
+              <span>03 / COLLECTION</span>
+              <h3>Accessories</h3>
+              <p>Complete your perfect look</p>
+              <div className="category-arrow">
+                <ArrowRight size={20} />
+              </div>
+            </div>
+          </Link>
+
+        </div>
+
+      </section>
+
+
+      {/* PROMO SECTION */}
+      <section className="promo-section">
+
+        <div className="promo-content">
+          <span>THE MY APP EXPERIENCE</span>
+
+          <h2>
+            Good Products.
+            <br />
+            Better Experiences.
+          </h2>
+
+          <p>
+            Discover a collection designed around your lifestyle.
+            Quality, convenience and style come together
+            to make every shopping experience special.
+          </p>
+
+          <Link href="/products" className="promo-button">
+            Start Shopping <ArrowRight size={18} />
+          </Link>
+        </div>
+
+        <div className="promo-decoration">
+          <div className="promo-circle">
+            <ShoppingBag size={85} strokeWidth={1} />
+            <span>MY APP</span>
+          </div>
+          <Star className="promo-star" size={35} />
+        </div>
+
+      </section>
+
+
+      {/* BOTTOM CTA */}
+      <section className="home-cta">
+
+        <span>YOUR NEXT FAVOURITE IS WAITING</span>
+
+        <h2>Ready to Find Something You Love?</h2>
+
+        <p>
+          Explore our collection and make your shopping experience special.
+        </p>
+
+        <Link href="/products" className="cta-button">
+          Shop All Products <ArrowRight size={18} />
+        </Link>
+
+      </section>
+
+    </main>
   );
 }
